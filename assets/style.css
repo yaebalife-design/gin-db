@@ -1833,3 +1833,8 @@ h1, h2, h3, .card__title, .section__title {
 .dx-buy .affiliate-btns{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:0}
 .dx .dx-buy .affiliate-btn{color:#fff}.dx .dx-buy .affiliate-btn--amazon{color:#131921}
 .dx-buy .affiliate-btn{min-width:0;width:auto;justify-content:center;padding:9px 4px;font-size:12px}
+/* 2026-12-23 region pages: keep the 3 shop links on one row on phones */
+@media(max-width:480px){.rg-shop{gap:5px!important}.rg-shop a{margin:0!important;padding:8px 9px!important;font-size:12px!important}.rg-shop svg{display:none}.rg-shop img{position:absolute}}
+/* region pages: visit table stacks on phones, comparison rows get compact on wide screens */
+@media(max-width:560px){.rg-stack .dx-table thead{display:none}.rg-stack .dx-table tr{display:block;padding:12px 0;border-bottom:1px solid var(--line)}.rg-stack .dx-table th,.rg-stack .dx-table td{display:block;width:auto!important;border:0;padding:2px 6px}.rg-stack .dx-table tbody th{font-size:14px}.rg-stack .dx-table .dx-sub{display:inline;margin-left:8px}}
+@media(min-width:900px){.rg-wide .dx-table th>a{display:block}.rg-wide .dx-table th .dx-sub{display:inline-block;margin-right:14px}.rg-wide .dx-table th{width:52%}}
