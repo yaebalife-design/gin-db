@@ -1777,3 +1777,22 @@ h1, h2, h3, .card__title, .section__title {
   word-break: auto-phrase;
   text-wrap: balance;
 }
+
+/* 年末の締切の案内と、地域ページの返礼品一覧（2026-12-23） */
+.yearend-note{font-size:13px;line-height:1.8;color:var(--ink);margin:10px 0 0;padding:10px 14px;
+  background:rgba(184,148,79,.12);border-radius:8px}
+.yearend-note[hidden]{display:none}
+.yearend-note a{color:var(--green);font-weight:600;white-space:nowrap}
+.rfz{list-style:none;margin:16px 0 8px;padding:0;display:grid;gap:10px}
+@media(min-width:720px){.rfz{grid-template-columns:1fr 1fr}}
+.rfz li{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.rfz__name a{font-family:var(--serif);font-size:16px;font-weight:700;color:var(--green-dark);text-decoration:none}
+.rfz__name span{display:block;font-size:12.5px;color:var(--sub);margin-top:2px}
+.rfz .furusato-block__links{margin:10px 0 0}
+.rfz__more{margin-top:10px;font-size:13px}
+.rfz__more a{color:var(--green);font-weight:600;display:inline-flex;align-items:center;min-height:44px}
+/* スマホで「ふるさとチョイ／スで見る」と切れていた。店名は切らず、額と容量は次の行へ */
+@media(max-width:560px){
+  .furusato-block__links .affiliate-link{flex-wrap:wrap;gap:0 4px}
+  .furusato-block__links .affiliate-link small{order:3;flex-basis:100%;margin-left:-4px}
+}

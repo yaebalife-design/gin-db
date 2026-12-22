@@ -158,7 +158,19 @@
     toggle();
   }
 
+  // 年末だけ出す案内（ふるさと納税の年内の締切）。毎年 11/15〜12/31 の日本時間だけ表示する
+  function initYearEnd() {
+    var els = document.querySelectorAll('[data-yearend]');
+    if (!els.length) return;
+    var j = new Date(Date.now() + 9 * 3600 * 1000);
+    var m = j.getUTCMonth() + 1, d = j.getUTCDate();
+    if (m === 12 || (m === 11 && d >= 15)) {
+      els.forEach(function (e) { e.hidden = false; });
+    }
+  }
+
   function init() {
+    initYearEnd();
     initReveal();
     initHeaderShadow();
     initNavToggle();
