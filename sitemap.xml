@@ -9,7 +9,7 @@
   <url><loc>https://gin-db.com/guide/10-ways-to-drink</loc><priority>0.85</priority><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://gin-db.com/guide/citrus-gin-ranking</loc><priority>0.85</priority><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://gin-db.com/guide/craft-gin-gift</loc><priority>0.85</priority><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://gin-db.com/guide/distillery-tour-5</loc><priority>0.85</priority><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://gin-db.com/guide/distillery-tour-5</loc><priority>0.85</priority><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://gin-db.com/guide/gin-abv</loc><priority>0.85</priority><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://gin-db.com/guide/gin-botanicals-guide</loc><priority>0.85</priority><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://gin-db.com/guide/gin-buck</loc><priority>0.85</priority><lastmod>2026-12-11</lastmod></url>
@@ -83,7 +83,7 @@
   <url><loc>https://gin-db.com/distillery/kurosawa-shuzo</loc><priority>0.8</priority><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://gin-db.com/distillery/kyotango-mairingen</loc><priority>0.8</priority><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://gin-db.com/distillery/kyoto-kinobi</loc><priority>0.8</priority><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://gin-db.com/distillery/kyoto-matsui-daimonji</loc><priority>0.8</priority><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://gin-db.com/distillery/kyoto-matsui-daimonji</loc><priority>0.8</priority><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://gin-db.com/distillery/kyoto-miyako</loc><priority>0.8</priority><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://gin-db.com/distillery/kyoya-yuzu</loc><priority>0.8</priority><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://gin-db.com/distillery/little-flower</loc><priority>0.8</priority><lastmod>2026-12-09</lastmod></url>
@@ -128,7 +128,7 @@
   <url><loc>https://gin-db.com/distillery/sapporo-shusei</loc><priority>0.8</priority><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://gin-db.com/distillery/satasouji-akayane</loc><priority>0.8</priority><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://gin-db.com/distillery/satsuma-shuzo</loc><priority>0.8</priority><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://gin-db.com/distillery/seacliff-atami</loc><priority>0.8</priority><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://gin-db.com/distillery/seacliff-atami</loc><priority>0.8</priority><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://gin-db.com/distillery/seifuku</loc><priority>0.8</priority><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://gin-db.com/distillery/sekinoichi</loc><priority>0.8</priority><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://gin-db.com/distillery/senjo</loc><priority>0.8</priority><lastmod>2026-12-09</lastmod></url>
@@ -171,7 +171,7 @@
   <url><loc>https://gin-db.com/region/okinawa</loc><priority>0.8</priority><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://gin-db.com/region/shikoku</loc><priority>0.8</priority><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://gin-db.com/region/tohoku</loc><priority>0.8</priority><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://gin-db.com/gin/agct-1</loc><priority>0.7</priority><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://gin-db.com/gin/agct-1</loc><priority>0.7</priority><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://gin-db.com/gin/akashi-bay-1</loc><priority>0.7</priority><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://gin-db.com/gin/akashi-bay-2</loc><priority>0.7</priority><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://gin-db.com/gin/akatorii-1</loc><priority>0.7</priority><lastmod>2026-12-18</lastmod></url>
@@ -240,7 +240,7 @@
   <url><loc>https://gin-db.com/gin/hombo-tsunuki-1</loc><priority>0.7</priority><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://gin-db.com/gin/hombo-tsunuki-2</loc><priority>0.7</priority><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://gin-db.com/gin/hombo-tsunuki-3</loc><priority>0.7</priority><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://gin-db.com/gin/iseman-1</loc><priority>0.7</priority><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://gin-db.com/gin/iseman-1</loc><priority>0.7</priority><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://gin-db.com/gin/ishikawa-shuzo-okinawa-1</loc><priority>0.7</priority><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://gin-db.com/gin/ishikawa-shuzo-okinawa-2</loc><priority>0.7</priority><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://gin-db.com/gin/jin7-miyagahama-1</loc><priority>0.7</priority><lastmod>2026-12-23</lastmod></url>
@@ -289,7 +289,7 @@
   <url><loc>https://gin-db.com/gin/kyoto-kinobi-3</loc><priority>0.7</priority><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://gin-db.com/gin/kyoto-kinobi-4</loc><priority>0.7</priority><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://gin-db.com/gin/kyoto-kinobi-5</loc><priority>0.7</priority><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://gin-db.com/gin/kyoto-matsui-daimonji-1</loc><priority>0.7</priority><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://gin-db.com/gin/kyoto-matsui-daimonji-1</loc><priority>0.7</priority><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://gin-db.com/gin/kyoto-matsui-daimonji-2</loc><priority>0.7</priority><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://gin-db.com/gin/kyoto-matsui-daimonji-3</loc><priority>0.7</priority><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://gin-db.com/gin/kyoto-miyako-1</loc><priority>0.7</priority><lastmod>2026-12-18</lastmod></url>
@@ -358,7 +358,7 @@
   <url><loc>https://gin-db.com/gin/nissin-shurui-1</loc><priority>0.7</priority><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://gin-db.com/gin/nissin-shurui-2</loc><priority>0.7</priority><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://gin-db.com/gin/nissin-shurui-3</loc><priority>0.7</priority><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://gin-db.com/gin/nozawa-onsen-1</loc><priority>0.7</priority><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://gin-db.com/gin/nozawa-onsen-1</loc><priority>0.7</priority><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://gin-db.com/gin/nozawa-onsen-2</loc><priority>0.7</priority><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://gin-db.com/gin/nozawa-onsen-3</loc><priority>0.7</priority><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://gin-db.com/gin/nozawa-onsen-4</loc><priority>0.7</priority><lastmod>2026-12-18</lastmod></url>
@@ -399,7 +399,7 @@
   <url><loc>https://gin-db.com/gin/satasouji-akayane-6</loc><priority>0.7</priority><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://gin-db.com/gin/satasouji-akayane-7</loc><priority>0.7</priority><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://gin-db.com/gin/satsuma-shuzo-1</loc><priority>0.7</priority><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://gin-db.com/gin/seacliff-atami-1</loc><priority>0.7</priority><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://gin-db.com/gin/seacliff-atami-1</loc><priority>0.7</priority><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://gin-db.com/gin/seacliff-atami-2</loc><priority>0.7</priority><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://gin-db.com/gin/seifuku-1</loc><priority>0.7</priority><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://gin-db.com/gin/sekinoichi-1</loc><priority>0.7</priority><lastmod>2026-12-18</lastmod></url>
