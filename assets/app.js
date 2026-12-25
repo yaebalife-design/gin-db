@@ -169,8 +169,17 @@
     }
   }
 
+  // 期限つきの案内（年末年始の休みなど）。日本時間でその日を過ぎたら消す
+  function initUntil() {
+    var today = new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 10);
+    document.querySelectorAll('[data-until]').forEach(function (e) {
+      if (today > e.getAttribute('data-until')) e.remove();
+    });
+  }
+
   function init() {
     initYearEnd();
+    initUntil();
     initReveal();
     initHeaderShadow();
     initNavToggle();

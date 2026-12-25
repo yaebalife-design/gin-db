@@ -1838,3 +1838,8 @@ h1, h2, h3, .card__title, .section__title {
 /* region pages: visit table stacks on phones, comparison rows get compact on wide screens */
 @media(max-width:560px){.rg-stack .dx-table thead{display:none}.rg-stack .dx-table tr{display:block;padding:12px 0;border-bottom:1px solid var(--line)}.rg-stack .dx-table th,.rg-stack .dx-table td{display:block;width:auto!important;border:0;padding:2px 6px}.rg-stack .dx-table tbody th{font-size:14px}.rg-stack .dx-table .dx-sub{display:inline;margin-left:8px}}
 @media(min-width:900px){.rg-wide .dx-table th>a{display:block}.rg-wide .dx-table th .dx-sub{display:inline-block;margin-right:14px}.rg-wide .dx-table th{width:52%}}
+/* 2026-12-25 行頭に「ー」や小さい「ッ」が来ない・最後の行が1〜2文字だけにならないようにする */
+main,main *{line-break:strict}
+main p,main li,main td,main small{text-wrap:pretty}
+/* 地域ページの表とあらまし：「載ってい／ない」「添／える」と言葉の途中で折らない（2026-12-25） */
+.rg-stack .dx-table td{word-break:auto-phrase}@media(min-width:380px){.dx-table td:last-child{word-break:auto-phrase;overflow-wrap:break-word}}@media(max-width:359px){main h2 .nw{white-space:normal!important}}
