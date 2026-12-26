@@ -1,8 +1,10 @@
 /* ========== Reset ========== */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+/* 2026-12-27 本文の和文は端末の書体を使う（Noto Sans JP の読み込みをやめた）。
+   書体データが1ページ1.2〜1.8MBあり、低速回線で画像の表示が11秒かかっていた → 3.6秒。見出しの明朝は700だけ読む */
 body {
-  font-family: 'Inter', 'Noto Sans JP', -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic UI", sans-serif;
+  font-family: 'Inter', "Hiragino Sans", "Hiragino Kaku Gothic ProN", 'Noto Sans JP', "Noto Sans CJK JP", Meiryo, sans-serif;
   background: #faf8f3;
   color: #1a1a1a;
   line-height: 1.7;
@@ -51,7 +53,7 @@ button { font-family: inherit; }
   --shadow-lg: 0 20px 50px rgba(0,0,0,0.16);
 
   --serif: 'Noto Serif JP', 'Cormorant Garamond', 'Yu Mincho', 'Hiragino Mincho ProN', serif;
-  --sans: 'Inter', 'Noto Sans JP', -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic UI", sans-serif;
+  --sans: 'Inter', "Hiragino Sans", "Hiragino Kaku Gothic ProN", 'Noto Sans JP', "Noto Sans CJK JP", Meiryo, sans-serif;
 
   --ease: cubic-bezier(.2,.8,.2,1);
 }

@@ -10,14 +10,14 @@
     + '    <div class="age-gate__logo">Gin-DB</div>'
     + '    <div class="age-gate__icon"><svg class="icon-svg" width="48" height="48" aria-hidden="true"><use href="/assets/icons.svg#i-glass"/></svg></div>'
     + '    <h2 id="ageGateTitle">あなたは20歳以上ですか？</h2>'
-    + '    <p>本サイトは日本のクラフトジン情報を提供するデータベースです。<br>'
+    + '    <p>日本のクラフトジンの<br>データベースです。<br>'
     + '       20歳未満の方の閲覧はご遠慮ください。</p>'
     + '    <div class="age-gate__buttons">'
     + '      <button class="age-gate__btn age-gate__btn--yes" id="ageYes">はい（20歳以上）</button>'
     + '      <button class="age-gate__btn age-gate__btn--no" id="ageNo">いいえ</button>'
     + '    </div>'
-    + '    <p class="age-gate__notice"><svg class="icon-svg" width="12" height="12" aria-hidden="true"><use href="/assets/icons.svg#i-warning"/></svg> 20歳未満の飲酒は法律で禁止されています。<br>'
-    + '       飲酒は適量を守り、節度を持ってお楽しみください。</p>'
+    + '    <p class="age-gate__notice"><svg class="icon-svg" width="12" height="12" aria-hidden="true"><use href="/assets/icons.svg#i-warning"/></svg> 20歳未満の飲酒は<br>法律で禁止されています。<br>'
+    + '       飲酒は適量を守り、<br>節度を持ってお楽しみください。</p>'
     + '  </div>'
     + '</div>';
 
