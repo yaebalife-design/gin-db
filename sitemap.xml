@@ -5,7 +5,7 @@
   <url><loc>https://gin-db.com/botanical</loc><priority>0.9</priority><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://gin-db.com/awards</loc><priority>0.9</priority><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://gin-db.com/award-winners</loc><priority>0.9</priority><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://gin-db.com/furusato</loc><priority>0.9</priority><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://gin-db.com/furusato</loc><priority>0.9</priority><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://gin-db.com/guide/</loc><priority>0.9</priority><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://gin-db.com/guide/10-ways-to-drink</loc><priority>0.85</priority><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://gin-db.com/guide/citrus-gin-ranking</loc><priority>0.85</priority><lastmod>2026-12-26</lastmod></url>
@@ -203,7 +203,7 @@
   <url><loc>https://gin-db.com/gin/chiyomusubi-2</loc><priority>0.7</priority><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://gin-db.com/gin/drift-mark-1</loc><priority>0.7</priority><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://gin-db.com/gin/echigo-yakuso-1</loc><priority>0.7</priority><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://gin-db.com/gin/echigo-yakuso-3</loc><priority>0.7</priority><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://gin-db.com/gin/echigo-yakuso-3</loc><priority>0.7</priority><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://gin-db.com/gin/echigo-yakuso-5</loc><priority>0.7</priority><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://gin-db.com/gin/echigo-yakuso-7</loc><priority>0.7</priority><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://gin-db.com/gin/ethical-spirits-1</loc><priority>0.7</priority><lastmod>2026-12-26</lastmod></url>
@@ -235,8 +235,8 @@
   <url><loc>https://gin-db.com/gin/hakutsuru-1</loc><priority>0.7</priority><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://gin-db.com/gin/hakutsuru-2</loc><priority>0.7</priority><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://gin-db.com/gin/hakutsuru-3</loc><priority>0.7</priority><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://gin-db.com/gin/hamada-juju-1</loc><priority>0.7</priority><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://gin-db.com/gin/hamada-juju-2</loc><priority>0.7</priority><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://gin-db.com/gin/hamada-juju-1</loc><priority>0.7</priority><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://gin-db.com/gin/hamada-juju-2</loc><priority>0.7</priority><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://gin-db.com/gin/haneda-brewery-1</loc><priority>0.7</priority><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://gin-db.com/gin/haneda-brewery-2</loc><priority>0.7</priority><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://gin-db.com/gin/haneda-brewery-3</loc><priority>0.7</priority><lastmod>2026-12-26</lastmod></url>
@@ -278,10 +278,10 @@
   <url><loc>https://gin-db.com/gin/komaki-1</loc><priority>0.7</priority><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://gin-db.com/gin/komaki-2</loc><priority>0.7</priority><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://gin-db.com/gin/komaki-3</loc><priority>0.7</priority><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://gin-db.com/gin/komasa-gin-1</loc><priority>0.7</priority><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://gin-db.com/gin/komasa-gin-2</loc><priority>0.7</priority><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://gin-db.com/gin/komasa-gin-3</loc><priority>0.7</priority><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://gin-db.com/gin/komasa-gin-4</loc><priority>0.7</priority><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://gin-db.com/gin/komasa-gin-1</loc><priority>0.7</priority><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://gin-db.com/gin/komasa-gin-2</loc><priority>0.7</priority><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://gin-db.com/gin/komasa-gin-3</loc><priority>0.7</priority><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://gin-db.com/gin/komasa-gin-4</loc><priority>0.7</priority><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://gin-db.com/gin/kondo-shuzo-1</loc><priority>0.7</priority><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://gin-db.com/gin/kumazawa-shuzo-1</loc><priority>0.7</priority><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://gin-db.com/gin/kumazawa-shuzo-2</loc><priority>0.7</priority><lastmod>2026-12-26</lastmod></url>
@@ -473,8 +473,8 @@
   <url><loc>https://gin-db.com/gin/toranomon-distillery-9</loc><priority>0.7</priority><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://gin-db.com/gin/tsukasabotan-1</loc><priority>0.7</priority><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://gin-db.com/gin/tsukasabotan-2</loc><priority>0.7</priority><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://gin-db.com/gin/umegae-1</loc><priority>0.7</priority><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://gin-db.com/gin/umegae-2</loc><priority>0.7</priority><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://gin-db.com/gin/umegae-1</loc><priority>0.7</priority><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://gin-db.com/gin/umegae-2</loc><priority>0.7</priority><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://gin-db.com/gin/wakashio-424-1</loc><priority>0.7</priority><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://gin-db.com/gin/wakashio-424-2</loc><priority>0.7</priority><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://gin-db.com/gin/water-dragon-1</loc><priority>0.7</priority><lastmod>2026-12-26</lastmod></url>
