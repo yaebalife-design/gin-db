@@ -324,8 +324,11 @@ export async function onRequestPost({ request, env }) {
   }
 
   // --- スプレッドシートへ追記（本命）
+  // 「受信日時」は日本時間で入れる（ほかのサイトのタブとそろえる）。D1 の控えは UTC のまま
+  const atJst = new Date(Date.parse(at) + 9 * 3600 * 1000)
+    .toISOString().replace("T", " ").slice(0, 19);
   const sheetRow = [
-    at.replace("T", " ").slice(0, 19),
+    atJst,
     kind,
     name,
     email,
