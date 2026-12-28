@@ -1,10 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#1e3d29"/>
-      <stop offset="100%" stop-color="#2d5a3d"/>
-    </linearGradient>
-  </defs>
-  <rect width="32" height="32" rx="7" fill="url(#bg)"/>
-  <text x="16" y="22.5" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="18" fill="#d4b87f">G</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><title>Gin-DB</title><rect width="200" height="200" rx="44" fill="#1e3d29"/><g transform="translate(100 100) scale(.79) translate(-100 -100)"><path d="M158.0 47.8A78 78 0 1 0 178 100" fill="none" stroke="#fff" stroke-width="18"/><path d="M50 91.5H187V100H172V108.5H143L108.5 147V176H91.5V147L57 108.5H50Z" fill="#fff"/><path d="M73.5 113H126.5L100 140Z" fill="#d4b87f"/><circle cx="118" cy="72.5" r="13" fill="#d4b87f"/></g></svg>
