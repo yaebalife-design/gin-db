@@ -102,6 +102,11 @@ h1, h2, h3, h4 {
 }
 .skip-link:focus { top: 0; }
 
+/* Safari（iPhone）の pretty は全部の行を短めにそろえるので、右に3〜4文字分の空きが出る。Safari だけ普通の折り返しに（2026-12-28 社長の指摘） */
+@supports (hanging-punctuation:first){:root{--pretty:wrap}}
+/* 色の指定が無いボタンは iPhone で青くなる */
+button{color:var(--ink)}
+
 /* ========== Header ========== */
 .site-header {
   background: rgba(255, 255, 255, 0.85);
@@ -1848,6 +1853,6 @@ h1, h2, h3, .card__title, .section__title {
 @media(min-width:900px){.rg-wide .dx-table th>a{display:block}.rg-wide .dx-table th .dx-sub{display:inline-block;margin-right:14px}.rg-wide .dx-table th{width:52%}}
 /* 2026-12-25 行頭に「ー」や小さい「ッ」が来ない・最後の行が1〜2文字だけにならないようにする */
 main,main *{line-break:strict}
-main p,main li,main td,main small{text-wrap:pretty}
+main li,main td,main small{text-wrap:pretty}main p{text-wrap:var(--pretty,pretty)}
 /* 地域ページの表とあらまし：「載ってい／ない」「添／える」と言葉の途中で折らない（2026-12-25） */
 .rg-stack .dx-table td{word-break:auto-phrase}@media(min-width:380px){.dx-table td:last-child{word-break:auto-phrase;overflow-wrap:break-word}}@media(max-width:359px){main h2 .nw{white-space:normal!important}}
