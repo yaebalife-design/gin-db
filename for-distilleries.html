@@ -114,6 +114,27 @@
 .fd-h2{font-family:var(--serif);font-size:22px;border-bottom:2px solid var(--gold);padding-bottom:8px;margin:8px 0 18px}
 @media (max-width:640px){.fd-grid{grid-template-columns:1fr}}
 </style>
+
+<style>
+.fd-ex{display:grid;grid-template-columns:96px minmax(0,1fr) 18px;gap:14px;align-items:center;margin:14px 0;padding:10px 14px 10px 10px;background:#fff;border:1px solid var(--line);border-radius:12px;color:inherit;text-decoration:none;transition:border-color .2s,box-shadow .2s}
+.fd-ex:hover{border-color:var(--gold);box-shadow:0 6px 18px rgba(20,40,30,.09)}
+.fd-ex img{width:96px;height:72px;object-fit:cover;object-position:42% 50%;border-radius:8px;display:block}
+.fd-ex small{display:block;font-size:12px;color:var(--sub);line-height:1.6}
+.fd-ex b{display:block;font-size:15px;line-height:1.55;color:var(--green-dark)}
+.fd-ex b span{display:inline-block}
+.fd-ex svg{width:18px;height:18px;color:var(--gold-deep)}
+.fd-pr{margin:44px 0 8px;scroll-margin-top:90px}
+.fd-pr>p{font-size:14px;line-height:1.9;margin:0 0 14px}
+.fd-kit{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
+.fd-tile{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff;color:var(--green-dark);text-decoration:none;font-family:inherit;padding:0;cursor:pointer;transition:border-color .2s}
+.fd-tile:hover{border-color:var(--gold)}
+.fd-tile__v{flex:none;display:flex;align-items:center;justify-content:center;height:84px;width:100%;box-sizing:border-box;font-size:11.5px;line-height:1.7;text-align:left;color:var(--sub);padding:0 14px}
+.fd-tile.is-dark .fd-tile__v{background:var(--green-dark)}
+.fd-tile__v img{width:min(140px,92%);height:auto;display:block}
+.fd-tile__b{width:100%;box-sizing:border-box;border-top:1px solid var(--line);padding:12px 4px;text-align:center;font-size:13px;font-weight:700;line-height:1.5}
+@media(max-width:640px){.fd-ex{grid-template-columns:80px minmax(0,1fr) 16px;gap:12px;padding-right:10px}.fd-ex img{width:80px}.fd-ex b{font-size:14.5px}
+.fd-kit{grid-template-columns:1fr 1fr}.fd-tile__v{height:74px}.fd-tile:last-child{grid-column:1/-1}.fd-tile:last-child .fd-tile__v{height:auto;padding:12px 14px;font-size:13px}}
+</style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4574282182317615" crossorigin="anonymous"></script>
 </head>
 <body>
@@ -170,15 +191,19 @@
   </div>
 
   <section class="fd-iv" aria-labelledby="fd-iv-title">
-    <h2 id="fd-iv-title">インタビューにご協力いただける蒸溜所を募集しています</h2>
-    <p>銘柄の数字やボタニカルだけでは伝わらない、造り手の考えや土地とのつながりを伺い、Gin-DBの記事として掲載します。</p>
+    <h2 id="fd-iv-title">蒸溜所インタビュー募集中</h2>
+    <p>造り手の考えや土地とのつながりを伺い、記事にします。取材も掲載も無料です。</p>
     <ul>
-      <li>取材は<strong>すべてメールでのやり取り</strong>です。お送りする質問に、ご都合のよいときにご回答ください</li>
-      <li>記事は<strong>公開前に必ずご確認いただき</strong>、公開後も修正・取り下げのご希望に対応します</li>
-      <li>記事から貴蒸溜所のページと公式オンラインショップへリンクします（記事の中に広告リンクは置きません）</li>
-      <li>取材・掲載は無料です</li>
+      <li>やり取りは<strong>メールだけ</strong>です。質問は5問ほどで、追加で数問お伺いする場合がございます</li>
+      <li><strong>公開前に必ずご確認</strong>いただきます。公開後の修正や取り下げにも対応します</li>
+      <li>トップページや銘柄のページからも、記事をご案内します</li>
     </ul>
-    <p style="margin-top:8px;">ご希望の場合は、下のフォームで「取材・インタビューのご希望」を選んでお送りください。こちらから質問をお送りします。</p>
+    <a class="fd-ex" href="interview/tankyu-distillery.html">
+      <img src="assets/images/interview/tankyu-card.webp" width="1200" height="675" alt="" loading="lazy">
+      <span><small>インタビュー記事の例</small><b><span>北海道東川町の</span><span>丹丘蒸留所</span></b></span>
+      <svg aria-hidden="true"><use href="/assets/icons.svg#i-arrow-right"/></svg>
+    </a>
+    <p>ご希望の方は、下のフォームで「取材・インタビューのご希望」をお選びください。</p>
   </section>
 
   <h2 class="fd-h2">ご連絡フォーム</h2>
@@ -270,6 +295,16 @@
     </form>
 
   </div>
+
+  <section class="fd-pr" id="logo" aria-labelledby="fd-pr-title">
+    <h2 class="fd-h2" id="fd-pr-title">Gin-DBのロゴと紹介文</h2>
+    <p>サイトやSNSで、ご自由にお使いください。</p>
+    <div class="fd-kit">
+      <a class="fd-tile" href="assets/press/gin-db-logo.png" download><span class="fd-tile__v"><img src="assets/press/gin-db-logo.svg" width="1908" height="570" alt="Gin-DBのロゴ"></span><span class="fd-tile__b">ロゴを保存</span></a>
+      <a class="fd-tile is-dark" href="assets/press/gin-db-logo-white.png" download><span class="fd-tile__v"><img src="assets/press/gin-db-logo-white.png" width="1908" height="570" alt="Gin-DBのロゴ、白文字"></span><span class="fd-tile__b">白文字のロゴを保存</span></a>
+      <button type="button" class="fd-tile" id="fd-copy"><span class="fd-tile__v" id="fd-blurb">Gin-DBは、日本のクラフトジンを銘柄、素材、受賞歴、地域から探せるデータベースです。</span><span class="fd-tile__b" aria-live="polite">紹介文をコピー</span></button>
+    </div>
+  </section>
 
 </main>
 
@@ -407,5 +442,18 @@
 })();
 </script>
 
+
+<script>
+(function(){
+  var b=document.getElementById('fd-copy'),p=document.getElementById('fd-blurb');
+  if(!b||!p||!navigator.clipboard) return;
+  var l=b.querySelector('.fd-tile__b'),label=l.textContent;
+  b.addEventListener('click',function(){
+    navigator.clipboard.writeText(p.textContent+'\nhttps://gin-db.com').then(function(){
+      l.textContent='コピーしました'; setTimeout(function(){ l.textContent=label; },2000);
+    });
+  });
+})();
+</script>
 </body>
 </html>
