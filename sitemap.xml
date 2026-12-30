@@ -98,7 +98,7 @@
   <url><loc>https://gin-db.com/distillery/mercian-yatsushiro</loc><priority>0.8</priority><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://gin-db.com/distillery/miho-shurui</loc><priority>0.8</priority><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://gin-db.com/distillery/mikuni-distillery</loc><priority>0.8</priority><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://gin-db.com/distillery/minakuchi-shuzo</loc><priority>0.8</priority><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://gin-db.com/distillery/minakuchi-shuzo</loc><priority>0.8</priority><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://gin-db.com/distillery/miyagi-craft-gin</loc><priority>0.8</priority><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://gin-db.com/distillery/miyashita-okayama</loc><priority>0.8</priority><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://gin-db.com/distillery/mizuho-origin1848</loc><priority>0.8</priority><lastmod>2026-12-26</lastmod></url>
@@ -173,7 +173,7 @@
   <url><loc>https://gin-db.com/region/kanto</loc><priority>0.8</priority><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://gin-db.com/region/kyushu</loc><priority>0.8</priority><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://gin-db.com/region/okinawa</loc><priority>0.8</priority><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://gin-db.com/region/shikoku</loc><priority>0.8</priority><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://gin-db.com/region/shikoku</loc><priority>0.8</priority><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://gin-db.com/region/tohoku</loc><priority>0.8</priority><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://gin-db.com/gin/agct-1</loc><priority>0.7</priority><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://gin-db.com/gin/akashi-bay-1</loc><priority>0.7</priority><lastmod>2026-12-26</lastmod></url>
@@ -325,9 +325,9 @@
   <url><loc>https://gin-db.com/gin/miho-shurui-2</loc><priority>0.7</priority><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://gin-db.com/gin/miho-shurui-3</loc><priority>0.7</priority><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://gin-db.com/gin/mikuni-distillery-1</loc><priority>0.7</priority><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://gin-db.com/gin/minakuchi-shuzo-1</loc><priority>0.7</priority><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://gin-db.com/gin/minakuchi-shuzo-2</loc><priority>0.7</priority><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://gin-db.com/gin/minakuchi-shuzo-3</loc><priority>0.7</priority><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://gin-db.com/gin/minakuchi-shuzo-1</loc><priority>0.7</priority><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://gin-db.com/gin/minakuchi-shuzo-2</loc><priority>0.7</priority><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://gin-db.com/gin/minakuchi-shuzo-3</loc><priority>0.7</priority><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://gin-db.com/gin/miyagi-craft-gin-1</loc><priority>0.7</priority><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://gin-db.com/gin/miyagi-craft-gin-2</loc><priority>0.7</priority><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://gin-db.com/gin/miyagi-craft-gin-3</loc><priority>0.7</priority><lastmod>2026-12-26</lastmod></url>
