@@ -343,10 +343,10 @@ button{color:var(--ink)}
   letter-spacing: -0.02em;
 }
 .hero__stat .label {
-  font-size: 10px;
-  color: rgba(255,255,255,0.65);
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
+  font-size: 12px;
+  color: rgba(255,255,255,0.75);
+  letter-spacing: 0.06em;
+  line-height: 1.5;
   margin-top: 10px;
   display: block;
   font-weight: 500;
@@ -1917,3 +1917,7 @@ main li,main td,main small,main p{text-wrap:var(--pretty,pretty)}
 .dx .rgpf+.rgd,.dx .rgpf+.rg-pr+.rgd{border-top:0;padding-top:4px}
 @media(max-width:560px){.dx .rgpf{font-size:19px!important;padding:12px 16px;margin-top:44px!important}.dx h2.rgpf{margin-top:0!important}}
 .dx h2+h3.rgpf{margin-top:20px!important}
+/* 見出しを意味の切れ目で改行する */
+.nb{display:inline-block}
+/* 表示計測の1px画像が並びのすき間を1つ余分に作り、次のボタンが右にずれるのを防ぐ（読み込みは残す） */
+.affiliate-link+img[width="1"]{position:absolute}
